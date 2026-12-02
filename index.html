@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhamad Agus Alfansyah | Portofolio</title>
+  <meta name="description" content="Portofolio Muhamad Agus Alfansyah: mahasiswa Teknologi Informasi dengan pengalaman kerja industri di Taiwan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video class="bg-video" id="bgVideo" autoplay muted loop playsinline poster="assets/poster.jpg">
+    <source src="assets/bg.mp4" type="video/mp4">
+  </video>
+  <div class="bg-overlay"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav glass" aria-label="Navigasi utama">
+      <a href="#beranda" class="brand">Alfansyah</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#tentang" data-i18n="nav.about">Tentang</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#pengalaman" data-i18n="nav.exp">Pengalaman</a></li>
+        <li><a href="#kontak" class="nav-cta" data-i18n="nav.cta">Hubungi saya</a></li>
+      </ul>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Ganti bahasa / Change language"><span data-l="id" class="on">ID</span><span data-l="en">EN</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. BERANDA -->
+    <section id="beranda" class="hero">
+      <figure class="portrait glass">
+        <img src="assets/foto.jpg" alt="Foto Muhamad Agus Alfansyah" width="640" height="800">
+      </figure>
+      <div class="hero-text">
+        <p class="status"><i></i><span data-i18n="hero.status">Terbuka untuk kesempatan kerja</span></p>
+        <h1>Muhamad Agus Alfansyah</h1>
+        <p class="role">Junior Web Developer &amp; IT Programmer</p>
+        <p class="lead" data-i18n="hero.lead">Halo, saya Alfansyah. Lulusan SMK Rekayasa Perangkat Lunak yang sedang menyelesaikan studi Teknologi Informasi. Saya membangun website yang rapi dan mudah dipakai, dengan ketelitian yang terasah dari pengalaman kerja di industri farmasi Taiwan.</p>
+        <blockquote class="quote" data-i18n="hero.quote">“Bekerja dengan tenang, menyelesaikan dengan tegas.”</blockquote>
+        <div class="actions">
+          <a href="#kontak" class="btn primary" data-i18n="hero.cta">Hubungi saya</a>
+          <!-- <a href="assets/cv-alfansyah.pdf" class="btn ghost" download data-i18n="hero.cv">Unduh CV</a> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TENTANG SAYA -->
+    <section id="tentang" class="section about">
+     <div class="glass panel about-grid">
+  <div class="about-col">
+    <h3 class="about-h" data-i18n="about.h1">Junior Web Developer &amp; Mahasiswa Teknologi Informasi</h3>
+    <p data-i18n="about.p1">Saya adalah seorang Junior Web Developer lulusan Teknologi Informasi Politeknik NEST Sukoharjo, dengan latar belakang SMK Rekayasa Perangkat Lunak. Saya berfokus pada pengembangan aplikasi web berbasis PHP dan MySQL, dengan minat pada integrasi API dan aplikasi yang praktis digunakan sehari-hari. Selain itu, pengalaman magang di Taiwan membentuk disiplin kerja, ketelitian, dan kemampuan beradaptasi di lingkungan lintas budaya. Saya belajar dari dasar, mengikuti bootcamp coding, dan terus membuat project kecil untuk mengasah kemampuan.</p>
+
+    <h3 class="about-h" data-i18n="about.h2">Pengalaman Profesional</h3>
+    <p data-i18n="about.p2">Saya pernah magang di <strong>TEH SENG Pharmaceutical Mfg. Co., Ltd.</strong>, Tainan, Taiwan (Februari – Agustus 2026), di divisi produksi: <strong>mixing, packaging, dan quality control</strong>. Saya juga membantu packing produk ekspor di gudang. Dari sana saya terbiasa bekerja sesuai SOP, teliti, dan berkolaborasi di lingkungan internasional. <a class="inline-link" href="#pengalaman">Lihat detailnya</a>.</p>
+  </div>
+
+  <div class="about-col">
+    <h3 class="about-h" data-i18n="about.h3">Spesialisasi &amp; Tech Stack Inti</h3>
+    <p data-i18n="about.p3">Sebagai Junior Web Developer, saya berfokus pada pengembangan aplikasi web menggunakan PHP dan MySQL, serta integrasi layanan pihak ketiga melalui API. Keahlian saya meliputi:</p>
+    <ul class="stack">
+      <li data-i18n="stack.fe"><b>Frontend Dasar:</b> HTML, CSS, JavaScript, desain responsif.</li>
+      <li data-i18n="stack.be"><b>Backend:</b> PHP Native, sistem autentikasi (login/register & session), integrasi REST API (Google Gemini API, Open API).</li>
+      <li data-i18n="stack.db"><b>Database:</b> MySQL (perancangan tabel, relasi PK/FK, ERD, caching data), phpMyAdmin.</li>
+      <li><b>Tools:</b> VS Code, XAMPP, Git/GitHub.</li>
+      <li data-i18n="stack.web"><b>Aplikasi Web:</b> Progressive Web App (PWA).</li>
+      <li data-i18n="stack.std"><b>Standar kerja:</b> SOP dan quality control dari pengalaman produksi farmasi.</li>
+      <li data-i18n="stack.learn"><b>Sedang dipelajari:</b> Laravel, Git & GitHub, Tailwind CSS, dan keamanan aplikasi web.</li>
+    </ul>
+
+    <h3 class="about-h" data-i18n="about.h4">Mari Terkoneksi</h3>
+    <p data-i18n="about.p4">Saya terbuka untuk diskusi, kolaborasi, dan peluang kerja baru. Silakan hubungi saya melalui jaringan di bawah ini.</p>
+    <div class="socials"></div>
+  </div>
+</div>
+
+      <div>
+        <h3 class="sub" data-i18n="about.edu">Riwayat pendidikan &amp; bootcamp</h3>
+        <div class="logo-row">
+         <a href="https://ppsmk.dindik.jatimprov.go.id/profil/sekolah-detil/1141" target="_blank" rel="noopener noreferrer">
+  <img src="assets/logo-smk.png" alt="Logo SMK Widyagama Malang" title="SMK Widyagama Malang">
+</a>
+          <a href="https://politekniknest.ac.id/" target="_blank" rel="noopener noreferrer">
+  <img src="assets/logo-nest.png" alt="Logo Politeknik NEST Sukoharjo" title="Politeknik NEST Sukoharjo">
+</a>
+          <a href="https://www.dicoding.com/" target="_blank" rel="noopener noreferrer">
+  <img src="assets/logo-bootcamp.png" alt="Logo Bootcamp Coding" title="Bootcamp coding">
+</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROJECT: klik gambar untuk membuka website project -->
+    <section id="project" class="section">
+      <h2 class="section-title" data-i18n="proj.title">Portofolio project</h2>
+      <div class="grid two">
+        <article class="glass project-card">
+          <a class="shot ph" href="https://foodchechker.rf.gd/" target="_blank" rel="noopener" aria-label="Buka Halal Snack Checker">
+            <img src="assets/project-halal.jpg" alt="" onerror="this.remove()">
+            <span class="visit" data-i18n="visit">Buka website</span>
+          </a>
+          <div class="proj-body">
+            <span class="tag" data-i18n="proj.final">Project tugas akhir</span>
+            <h3>Food checker</h3>
+            <p data-i18n="proj.food">Aplikasi web untuk mengidentifikasi komposisi bahan tambahan pada sebuah makanan.</p>
+          </div>
+        </article>   <article class="glass project-card">
+          <a class="shot ph" href="https://alfansyahmarbun.github.io/arunikalivingsite/" target="_blank" rel="noopener" aria-label="Buka Halal Snack Checker">
+            <img src="assets/project-test.png" alt="" onerror="this.remove()">
+            <span class="visit" data-i18n="visit">Buka website</span>
+          </a>
+          <div class="proj-body">
+            <span class="tag" data-i18n="proj.test">Test Project website</span>
+            <h3>Website </h3>
+            <p data-i18n="proj.arunika">Company profile website for an interior design & build company.</p>
+            
+          </div>
+        </article>
+        <article class="glass project-card">
+          <a class="shot ph" href="#beranda" aria-label="Lihat web portofolio ini">
+            <img src="assets/project-porto.jpg" alt="" onerror="this.remove()">
+            <span class="visit" data-i18n="visit">Buka website</span>
+          </a>
+          <div class="proj-body">
+            <span class="tag" data-i18n="proj.done">Selesai</span>
+            <h3 data-i18n="proj.porto.h">Web portofolio ini</h3>
+           
+            
+          </div>
+        </article>
+        <!-- Mau tambah project? Salin satu blok <article> di atas, lalu ganti gambar, link, dan teksnya. -->
+      </div>
+    </section>
+
+    <!-- 4. PENGALAMAN -->
+    <section id="pengalaman" class="section">
+      <h2 class="section-title" data-i18n="exp.title">Pengalaman kerja &amp; magang</h2>
+      <ol class="timeline">
+        <li class="glass card">
+          <div class="exp-head">
+            <div class="logo"><b>TS</b><img src="assets/logo-tehseng.png" alt="Logo TEH SENG" onerror="this.remove()"></div>
+            <div>
+              <time data-i18n="exp.time">Feb 2026 – Agu 2026</time>
+              <h3 data-i18n="exp.role">Peserta Magang, Divisi Produksi</h3>
+              <p class="org">TEH SENG Pharmaceutical Mfg. Co., Ltd., Tainan, Taiwan</p>
+            </div>
+          </div>
+          <ul>
+            <li data-i18n="exp.b1">Mengerjakan proses mixing, packaging, dan QC sesuai standar pabrik farmasi.</li>
+            <li data-i18n="exp.b2">Rotasi di beberapa unit produksi, sehingga cepat menguasai alur kerja baru.</li>
+            <li data-i18n="exp.b3">Membantu packing produk untuk ekspor di gudang.</li>
+          </ul>
+        </li>
+        <!-- Mau tambah pengalaman? Salin satu blok <li> di atas, lalu ganti logo (assets/logo-xxx.png), tanggal, dan isinya. -->
+      </ol>
+    </section>
+
+    <!-- 5. KONTAK -->
+    <section id="kontak" class="section">
+      <div class="glass panel contact">
+        <h2 data-i18n="contact.h">Hubungi saya</h2>
+        <p data-i18n="contact.p">Tertarik bekerja sama atau punya peluang kerja? Kirim pesan, saya siap berdiskusi.</p>
+        <div class="socials big"></div>
+        <a class="btn primary" href="mailto:alfansyahmarbun634@gmail.com">alfansyahmarbun634@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="foot-grid">
+      <div>
+        <a href="#beranda" class="brand">Alfansyah</a>
+        <p data-i18n="foot.desc">Junior Web Developer &amp; IT Programmer.</p>
+      </div>
+      <div>
+        <h4 data-i18n="foot.nav">Navigasi</h4>
+        <ul>
+          <li><a href="#tentang" data-i18n="foot.about">Tentang saya</a></li>
+          <li><a href="#project">Project</a></li>
+          <li><a href="#pengalaman" data-i18n="nav.exp">Pengalaman</a></li>
+          <li><a href="#kontak" data-i18n="foot.contact">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="foot.connect">Terhubung</h4>
+        <div class="socials"></div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="year"></span> Muhamad Agus Alfansyah. <span data-i18n="foot.rights">Semua hak dilindungi.</span></span>
+      <span class="foot-actions">
+        <button id="videoToggle" class="video-toggle glass" aria-label="Jeda video latar">Jeda video</button>
+        <a href="#beranda" class="video-toggle glass" data-i18n="foot.top">Kembali ke atas</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

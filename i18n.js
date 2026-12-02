@@ -4,7 +4,7 @@
 const EN = {
   'nav.about': 'About', 'nav.exp': 'Experience', 'nav.cta': 'Contact me',
   'hero.status': 'Open to job opportunities',
-  'hero.lead': 'Hi, I\u2019m Alfansyah. I graduated from a vocational high school in Software Engineering and I\u2019m finishing my Information Technology studies. I build clean, easy-to-use websites, with the attention to detail I developed working in Taiwan\u2019s pharmaceutical industry.',
+  'hero.lead': 'Hi, I\u2019m Alfansyah. I graduated from a vocational high school in Software Engineering and I\u2019m finishing my Information Technology studies.',
   'hero.quote': '\u201CWork calmly, finish firmly.\u201D',
   'hero.cta': 'Contact me', 'hero.cv': 'Download CV',
   'about.h1': 'Junior Web Developer &amp; Information Technology Student',

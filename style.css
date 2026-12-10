@@ -48,9 +48,10 @@ main{max-width:1040px;margin:auto;padding:0 20px}
 .hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,430px) 1fr;gap:64px;align-items:center;padding:120px 0 60px}
 .status{display:inline-flex;align-items:center;gap:10px;font-size:.92rem;color:var(--stone);margin-bottom:22px}
 .status i{width:9px;height:9px;border-radius:50%;background:#7ee0a8;box-shadow:0 0 0 5px rgba(126,224,168,.18)}
+.greeting{font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin-bottom:14px}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1.05;letter-spacing:-.02em}
-.lead{max-width:34rem;margin:26px 0 34px;font-size:1.12rem;color:#d3dde5}
-.quote{margin:0 0 32px;padding-left:18px;border-left:2px solid var(--glacier);font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--stone)}
+.role{margin-top:14px;font-size:1.05rem;font-weight:500;letter-spacing:.08em;color:var(--glacier)}
+.lead{max-width:34rem;margin:22px 0 34px;font-size:1.12rem;color:#d3dde5}
 .actions{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:600;transition:transform .2s,background .2s}
 .btn:hover{transform:translateY(-2px)}

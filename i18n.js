@@ -4,11 +4,11 @@
 const EN = {
   'nav.about': 'About', 'nav.exp': 'Experience', 'nav.cta': 'Contact me',
   'hero.status': 'Open to job opportunities',
-  'hero.lead': 'Hi, I\u2019m Alfansyah. I graduated from a vocational high school in Software Engineering and I\u2019m finishing my Information Technology studies.',
+  // 'hero.lead': 'Hi, I\u2019m Alfansyah. I graduated from a vocational high school in Software Engineering and I\u2019m finishing my Information Technology studies.',
   'hero.quote': '\u201CWork calmly, finish firmly.\u201D',
   'hero.cta': 'Contact me', 'hero.cv': 'Download CV',
   'about.h1': 'Junior Web Developer &amp; Information Technology Student',
-  'about.p1': 'I\u2019m a Junior Web Developer, a graduate of Information Technology at Politeknik NEST Sukoharjo with a background in Software Engineering from vocational high school. I focus on web application development with PHP and MySQL, with an interest in API integration and practical everyday applications. My internship in Taiwan also shaped my work discipline, attention to detail, and ability to adapt in a cross-cultural environment. I learned from the basics, joined a coding bootcamp, and keep building small projects to sharpen my skills.',
+  'about.p1': 'I\u2019m a Junior Web Developer and a D3 Information Technology graduate of Politeknik NEST Sukoharjo, with a vocational school background in Software Engineering. I focus on building web applications with PHP and MySQL, with an interest in API integration and apps that are practical for everyday use. My internship at a pharmaceutical company in Taiwan shaped my work discipline, attention to detail, and ability to adapt to cross-cultural environments. I started from the basics, joined a coding bootcamp, and keep building projects to sharpen my skills.',
   'about.h2': 'Professional Experience',
   'about.p2': 'I interned at <strong>TEH SENG Pharmaceutical Mfg. Co., Ltd.</strong>, Tainan, Taiwan (February \u2013 August 2026), in the production division: <strong>mixing, packaging, and quality control</strong>. I also helped pack export products in the warehouse. There I became used to working by SOP, being thorough, and collaborating in an international environment. <a class="inline-link" href="#pengalaman">See the details</a>.',
   'about.h3': 'Specialization &amp; Core Tech Stack',
